@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4">
+  </script>
+  <style>
+        body {             
+            background-image: url("./img/bg-nueva.jpg");
+            background-repeat: no-repeat;
+            background-position: center;
+            background-size: cover;
+            background-attachment: fixed;
+            margin: 0;
+            min-height: 100vh; 
+        }
+
+        .container {
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            padding: 20px; 
+            box-sizing: border-box;
+            text-align: center;
+        }
+
+        p.font-serif {
+            max-width: 600px; 
+            word-wrap: break-word; 
+            padding: 0 10px;
+        }
+
+        button {
+            background-color: rgba(255, 255, 255, 0.9);
+            cursor: pointer;
+            transition: all 0.2s ease;
+            min-width: 160px;
+        }
+        
+        button:hover {
+            background-color: #991b1b;
+            color: white;
+            border-color: #991b1b;
+        }
+
+        #responda {
+            word-break: break-word;
+            max-width: 90%;
+        }
+
+        @media (max-width: 640px) {
+            .container {
+                justify-content: center !important; 
+                padding: 40px 15px;
+            }
+
+            .container h1 {
+                font-size: 1.50rem !important; 
+                margin-top: 0 !important;
+            }
+
+            .container h4 {
+                font-size: 1rem;
+                margin-top: 10px !important;
+            }
+
+            .container p.font-serif {
+                font-size: 1.25rem !important; 
+                margin-top: 15px !important;
+                line-height: 1.4;
+            }
+
+            button {
+                width: 80%; 
+                max-width: 280px;
+                padding: 12px !important;
+                font-size: 1.1rem;
+                margin-top: 20px !important;
+            }
+
+            #responda {
+                font-size: 1.25rem !important; 
+                margin-top: 15px !important;
+            }
+        }
+</style>
+  <title>JS - 7.2</title>
+</head>
+  
+<body>      
+        <div class="container">
+            <h1 class="text-red-800 text-3xl font-semibold mt-5 font-sans">Concurso</h1>
+            <h4 class="mt-5">Participantes de la competencia:</h4>
+            <p class="text-rose-800 text-2xl font-bold mt-5 font-serif">Ana, Oswaldo, Raúl, Celia, María, Antonio.</p>
+            <button class="mt-5 border-2 p-2 rounded-lg" onclick="concursar()">CONCURSAR</button>
+            <p id="responda" class="text-emerald-800 text-2xl font-bold font-sans mt-5"></p>
+        </div>
+
+        
+  
+  <script src="./js/app.js"></script>
+</body>
+
+</html>
